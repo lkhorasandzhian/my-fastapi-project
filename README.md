@@ -60,6 +60,9 @@ docker run -d -p 8001:80 -v shorturl_data:/app/data shorturl-service
 Примеры HTTP-запросов для тестирования API находятся в папке `curl/`.  
 Для работы с `.http`-файлами советую воспользоваться расширением [REST Client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client) в VS Code. Оно позволяет удобно отправлять запросы прямо в редакторе кода из файла с расширением `.http`.
 
+### CI / GitHub Actions
+В репозитории настроен базовый workflow GitHub Actions, который выполняет проверочную сборку Docker-образов для сервисов.
+
 ## Данные
 Данные сохраняются после перезапуска контейнеров с помощью БД SQLite.  
 Используются два отдельных Docker volumes под каждую БД.
