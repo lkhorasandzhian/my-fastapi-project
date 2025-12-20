@@ -36,6 +36,11 @@ Swagger: http://localhost:8001/docs
 ## Развертывание проекта
 Развертывание осуществляется с помощью Dockerfile-скриптов.
 
+### Docker Hub
+Собраны и опубликованы Docker-образы в репозитории Docker Hub:
+- TODO repository: https://hub.docker.com/r/lkhorasandzhian/todo-service
+- Short URL repository: https://hub.docker.com/r/lkhorasandzhian/shorturl-service
+
 ### TODO
 ```powershell
 docker build -t todo-service src/todo_app
