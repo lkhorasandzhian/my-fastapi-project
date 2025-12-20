@@ -1,0 +1,21 @@
+name: Docker build
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build TODO service
+        run: docker build src/todo_app -t todo-service
+
+      - name: Build Short URL service
+        run: docker build src/shorturl_app -t shorturl-service
