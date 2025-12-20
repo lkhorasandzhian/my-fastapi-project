@@ -1,0 +1,35 @@
+# Запросы к TODO сервису
+
+
+### TODO — создать задачу
+POST http://localhost:8000/items
+Content-Type: application/json
+
+{
+  "title": "Test task",
+  "description": "From http file",
+  "completed": false
+}
+
+
+### TODO — получить список задач
+GET http://localhost:8000/items
+
+
+### TODO — получить задачу по ID
+GET http://localhost:8000/items/1
+
+
+### TODO — обновить задачу
+PUT http://localhost:8000/items/1
+Content-Type: application/json
+
+{
+  "title": "Updated task",
+  "description": "Updated",
+  "completed": true
+}
+
+
+### TODO — удалить задачу
+DELETE http://localhost:8000/items/1

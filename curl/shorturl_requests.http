@@ -1,0 +1,18 @@
+# Запросы к Short URL сервису
+
+
+### Short URL — создать короткую ссылку
+POST http://localhost:8001/shorten
+Content-Type: application/json
+
+{
+  "url": "https://github.com"
+}
+
+
+### Short URL — редирект (переписать на полученный url)
+GET http://localhost:8001/AbC123
+
+
+### Short URL — полный URL (переписать на полученный url)
+GET http://localhost:8001/stats/AbC123
